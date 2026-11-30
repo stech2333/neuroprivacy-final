@@ -1,13 +1,23 @@
 
 # NeuroPrivacy Final
 
-EEG 个人历史共享隔离研究。此私有仓库归档 Final Protocol 1.0 的工程代码、Windows 进度监控、聚合结果与四张正式主图。正式验收于 2026 年 11 月 27 日完成，共 16 项。K1–K4 获支持，K5 通过联合非劣性与预测近似判定，K6 在受测的 OpenBMI、Stieger 离线路径通过。
+EEG 个人历史共享隔离研究。仓库归档早期正式协议的工程代码、Windows 进度监控、聚合结果与四张正式主图。正式验收于 2026 年 11 月 27 日完成，共 16 项。K1–K4 获支持，K5 通过联合非劣性与预测近似判定，K6 在受测的 OpenBMI、Stieger 离线路径通过。
 
 - [验收清单](manifests/acceptance_progress.md)
 - [冻结协议](<archive/Final Protocol 1.0.txt>) · [协议配置](configs/protocol.yaml) · [统计细则](configs/statistics.yaml)
 - [统一结果](results/report.md) · [队列表](results/table1_cohorts.csv) · [方法与资源表](results/table2_methods.csv)
 - [四张主图与图例](figures/final/legends.md) · [图表指纹](figures/final/provenance.json)
 - [复现核对](results/raw_reproduction_audit.json) · [阴性结果与偏离](results/deviations_and_negative_results.md)
+
+
+## 论文最终框架
+
+[Fed-S-PBNP](neuroprivacy/fed_spbnp/README.md) 实现背景参与者等权训练、Flower SecAgg+、结构化曲率发布、目标历史本地更新与当前会话校准。以下示例用合成特征验证完整运行路径及共享输出隔离。
+
+```sh
+python -m pip install -r requirements-fed-spbnp.txt
+python -m neuroprivacy.fed_spbnp.demo
+```
 
 ## 从聚合数据重建报告
 
