@@ -1,0 +1,42 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Decoding by evaluation arm in the development-selected pipelines.}}\label{tab:arm_means}
+\begin{tabularx}{\linewidth}{@{}Ylrrrr@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Arm} & \textbf{BA (\%)} & \textbf{Brier} & \textbf{AUROC} & \textbf{MAE} \\
+\midrule
+OpenBMI / CBraMod & No History & 67.82 & 0.2161 & 0.729 & 0.00996 \\
+ & Local-LR & 65.46 & 0.2094 & 0.714 & 0.10072 \\
+ & Exact Shared & 67.69 & 0.2143 & 0.728 & 0.00000 \\
+ & Scalar Anchor & 67.82 & 0.2147 & 0.728 & 0.00455 \\
+ & Fed-S-PBNP & 67.73 & 0.2142 & 0.728 & 0.00119 \\
+ & Matched History & 67.78 & 0.2150 & 0.728 & 0.01037 \\
+ & No History C20 & 67.22 & 0.2136 & 0.731 & \textemdash \\
+\addlinespace[3pt]
+OpenBMI / EEGPT & No History & 65.14 & 0.2127 & 0.741 & 0.02511 \\
+ & Local-LR & 62.08 & 0.2336 & 0.679 & 0.16358 \\
+ & Exact Shared & 65.97 & 0.2076 & 0.752 & 0.00000 \\
+ & Scalar Anchor & 64.86 & 0.2103 & 0.744 & 0.01712 \\
+ & Fed-S-PBNP & 66.39 & 0.2072 & 0.750 & 0.00565 \\
+ & Matched History & 64.17 & 0.2135 & 0.746 & 0.03529 \\
+ & No History C20 & 65.42 & 0.2085 & 0.741 & \textemdash \\
+\addlinespace[3pt]
+Stieger / TS & No History & 64.26 & 0.2168 & 0.718 & 0.03072 \\
+ & Local-LR & 59.38 & 0.2387 & 0.654 & 0.14237 \\
+ & Exact Shared & 65.34 & 0.2134 & 0.723 & 0.00000 \\
+ & Scalar Anchor & 64.83 & 0.2140 & 0.722 & 0.01171 \\
+ & Fed-S-PBNP & 65.74 & 0.2130 & 0.723 & 0.00747 \\
+ & Matched History & 65.23 & 0.2165 & 0.715 & 0.03995 \\
+ & No History C20 & 64.55 & 0.2164 & 0.720 & \textemdash \\
+\addlinespace[3pt]
+Stieger / EEGPT & No History & 64.66 & 0.2179 & 0.684 & 0.02807 \\
+ & Local-LR & 60.97 & 0.2387 & 0.659 & 0.15316 \\
+ & Exact Shared & 65.23 & 0.2142 & 0.696 & 0.00000 \\
+ & Scalar Anchor & 65.17 & 0.2144 & 0.696 & 0.01365 \\
+ & Fed-S-PBNP & 64.77 & 0.2136 & 0.700 & 0.00875 \\
+ & Matched History & 64.38 & 0.2156 & 0.691 & 0.03914 \\
+ & No History C20 & 64.03 & 0.2168 & 0.685 & \textemdash \\
+\bottomrule
+\end{tabularx}
+\tabnote{All arms used C8 except No History C20. MAE uses the C8 joint fit as reference. A dash indicates a comparison absent from the receipt. Units were 18 OpenBMI and 22 Stieger pairs.}
+\end{table}

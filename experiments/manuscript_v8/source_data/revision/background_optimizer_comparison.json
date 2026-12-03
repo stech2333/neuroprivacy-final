@@ -1,0 +1,44 @@
+{
+  "runner_sha256": "87a1460684942db9b4d469a203ea47feb50088f02051522f9876ca9bde45898f",
+  "pipelines": {
+    "OpenBMI_EEGPT": {
+      "head_dimension": 2049,
+      "lambda": 0.001,
+      "agd_320_stationarity_residual": 1.7829806228991542e-11,
+      "agd_320_head_dist_to_ref": 8.184587790362432e-07,
+      "lbfgs_queries_to_1e-5": 22,
+      "lbfgs_queries_to_2.61e-6": 25,
+      "lbfgs_queries_to_1e-6": 26,
+      "query_reduction_factor_vs_320": 12.8,
+      "head_dist_lbfgs_vs_agd": 0.0005953319948887934,
+      "downstream_C8_prob_MAE": 4.9402418823479025e-06,
+      "downstream_C8_prob_MAE_max": 9.243042375033095e-06
+    },
+    "Stieger_TS": {
+      "head_dimension": 947,
+      "lambda": 0.001,
+      "agd_320_stationarity_residual": 1.7313103671623767e-11,
+      "agd_320_head_dist_to_ref": 4.5738368823558455e-07,
+      "lbfgs_queries_to_1e-5": 19,
+      "lbfgs_queries_to_2.61e-6": 23,
+      "lbfgs_queries_to_1e-6": 25,
+      "query_reduction_factor_vs_320": 13.91304347826087,
+      "head_dist_lbfgs_vs_agd": 0.0008801202982655969,
+      "downstream_C8_prob_MAE": 5.576215972414281e-06,
+      "downstream_C8_prob_MAE_max": 1.2998024906756001e-05
+    },
+    "Stieger_EEGPT": {
+      "head_dimension": 2049,
+      "lambda": 0.001,
+      "agd_320_stationarity_residual": 1.7357455319158463e-11,
+      "agd_320_head_dist_to_ref": 8.955858861429609e-07,
+      "lbfgs_queries_to_1e-5": 19,
+      "lbfgs_queries_to_2.61e-6": 21,
+      "lbfgs_queries_to_1e-6": 21,
+      "query_reduction_factor_vs_320": 15.238095238095237,
+      "head_dist_lbfgs_vs_agd": 0.0007607060486872508,
+      "downstream_C8_prob_MAE": 4.359002543820686e-06,
+      "downstream_C8_prob_MAE_max": 6.678763502863949e-06
+    }
+  }
+}

@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{End-to-end decoding and probability fidelity across curvature sketch constructions.}}\label{tab:sketch_power_revision}
+\begin{tabularx}{\linewidth}{@{}llrrYYYY@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Sketch} & \textbf{Q} & \textbf{Saved} & \textbf{BA (pp)} & \textbf{Brier ($10^{-3}$)} & \textbf{MAE vs joint ($10^{-3}$)} & \textbf{MAE vs struct. ($10^{-3}$)} \\
+\midrule
+OB / EEGPT & $p=8, q=0$ & 1 & 98.0\% & $-0.14\;[-1.19,\,0.91]$ & $0.07\;[-0.89,\,1.02]$ & $9.37\;[8.05,\,10.69]$ & $8.33\;[7.11,\,9.55]$ \\
+ & $p=32, q=0$ & 1 & 96.8\% & $0.69\;[-0.39,\,1.78]$ & $-0.88\;[-1.84,\,0.08]$ & $7.09\;[6.15,\,8.03]$ & $5.64\;[4.90,\,6.38]$ \\
+ & $p=8, q=1$ & 2 & 96.0\% & $0.56\;[-0.50,\,1.62]$ & $-0.32\;[-1.06,\,0.43]$ & $6.52\;[5.54,\,7.51]$ & $4.17\;[3.33,\,5.01]$ \\
+ & Exact & 1 & 0\% & $0.42\;[-0.72,\,1.55]$ & $-0.44\;[-1.24,\,0.37]$ & $5.65\;[4.91,\,6.39]$ & \textemdash \\
+\addlinespace[3pt]
+ST / TS & $p=8, q=0$ & 1 & 97.4\% & $0.11\;[-0.90,\,1.12]$ & $0.01\;[-0.60,\,0.62]$ & $8.57\;[7.48,\,9.66]$ & $5.89\;[4.96,\,6.83]$ \\
+ & $p=32, q=0$ & 1 & 94.8\% & $0.06\;[-0.93,\,1.04]$ & $0.06\;[-0.49,\,0.60]$ & $8.18\;[7.33,\,9.02]$ & $4.70\;[3.99,\,5.42]$ \\
+ & $p=8, q=1$ & 2 & 94.8\% & $0.17\;[-0.53,\,0.87]$ & $-0.09\;[-0.65,\,0.47]$ & $7.94\;[7.09,\,8.78]$ & $3.80\;[3.18,\,4.42]$ \\
+ & Exact & 1 & 0\% & $0.40\;[-0.36,\,1.15]$ & $-0.32\;[-0.85,\,0.21]$ & $7.47\;[6.72,\,8.23]$ & \textemdash \\
+\addlinespace[3pt]
+ST / EEGPT & $p=8, q=0$ & 1 & 98.0\% & $-0.57\;[-1.47,\,0.34]$ & $-0.48\;[-1.35,\,0.39]$ & $12.71\;[10.82,\,14.61]$ & $10.58\;[8.90,\,12.26]$ \\
+ & $p=32, q=0$ & 1 & 96.8\% & $0.06\;[-0.45,\,0.56]$ & $-0.49\;[-1.18,\,0.19]$ & $10.41\;[8.67,\,12.16]$ & $8.71\;[7.12,\,10.29]$ \\
+ & $p=8, q=1$ & 2 & 96.0\% & $-0.34\;[-1.21,\,0.53]$ & $-0.45\;[-1.19,\,0.30]$ & $9.52\;[7.96,\,11.09]$ & $5.84\;[4.84,\,6.84]$ \\
+ & Exact & 1 & 0\% & $-0.45\;[-1.19,\,0.28]$ & $-0.58\;[-1.24,\,0.08]$ & $8.75\;[7.34,\,10.15]$ & \textemdash \\
+\bottomrule
+\end{tabularx}
+\tabnote{Pointwise 97.5\% paired $t$ intervals at C8 on identical direct background heads (18 OpenBMI, 22 Stieger pairs; OB, OpenBMI; ST, Stieger). Q denotes curvature aggregation queries; Saved denotes coordinate reduction relative to the dense $d^2$ matrix.}
+\end{table}

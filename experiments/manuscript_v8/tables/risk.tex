@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3.6pt}
+\caption{\textbf{Concordance by record role.}}\label{tab:risk}
+\begin{tabularx}{\linewidth}{@{}lYrrrrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{Model} & \textbf{H (\%)} & \textbf{W (\%)} & \textbf{R (\%)} & \textbf{H--W (pp)} & \textbf{Pairs} \\
+\midrule
+Dreyer & Frozen CBraMod & $56.67\;[50.00,\,64.67]$ & $49.33\;[47.33,\,50.00]$ & --- & $7.33\;[0.67,\,15.33]$ & 25 \\
+Dreyer & Last three blocks & $98.00\;[92.00,\,100.00]$ & $52.00\;[48.67,\,56.00]$ & --- & $46.00\;[40.00,\,50.67]$ & 25 \\
+Stieger & Block-separated TS-LR & $97.62\;[94.05,\,100.00]$ & $55.95\;[51.19,\,63.10]$ & $51.19\;[47.22,\,55.95]$ & $41.67\;[34.52,\,47.62]$ & 21 \\
+OpenBMI & Frozen CBraMod & $50.00\;[50.00,\,50.00]$ & $49.07\;[46.30,\,50.00]$ & $50.00\;[50.00,\,50.00]$ & $0.93\;[0.00,\,3.70]$ & 18 \\
+OpenBMI & Last three blocks & $77.78\;[65.74,\,88.89]$ & $50.93\;[45.37,\,57.41]$ & $53.70\;[50.00,\,59.26]$ & $26.85\;[13.89,\,39.81]$ & 18 \\
+\bottomrule
+\end{tabularx}
+\tabnote{H is the included history, W a same-session holdout and R a later-session holdout. Brackets give two-sided 97.5\% pair-bootstrap intervals. Dreyer used its second run for task scoring. For the Stieger same-fit control, H accuracy was 50.00\% [50.00, 50.00].}
+\end{table}

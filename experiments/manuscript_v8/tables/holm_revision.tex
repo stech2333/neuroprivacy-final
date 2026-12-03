@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Retrospective Holm analysis of Table 2 contrasts.}}\label{tab:holm_revision}
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+\textbf{Method} & \textbf{Pipeline} & \textbf{Task $P$} & \textbf{Holm $P$} & \textbf{Fidelity $P$} & \textbf{Holm $P$} \\
+\midrule
+Local-LR & OpenBMI / CBraMod & 0.2892 & 1 & 1 & 1 \\
+Local-LR & OpenBMI / EEGPT & 0.9716 & 1 & 1 & 1 \\
+Local-LR & Stieger / TS & 0.9998 & 1 & 1 & 1 \\
+Local-LR & Stieger / EEGPT & 0.9991 & 1 & 1 & 1 \\
+Scalar Anchor & OpenBMI / CBraMod & 2.013e-14 & 8.05e-14 & 4.246e-12 & 1.698e-11 \\
+Scalar Anchor & OpenBMI / EEGPT & 0.0129 & 0.0129 & 1 & 1 \\
+Scalar Anchor & Stieger / TS & 1.328e-06 & 2.655e-06 & 0.9969 & 1 \\
+Scalar Anchor & Stieger / EEGPT & 5.428e-07 & 1.628e-06 & 0.9996 & 1 \\
+Fed-S-PBNP & OpenBMI / CBraMod & 5.009e-14 & 2.004e-13 & 6.308e-24 & 2.523e-23 \\
+Fed-S-PBNP & OpenBMI / EEGPT & 5.397e-07 & 5.397e-07 & 2.628e-11 & 7.884e-11 \\
+Fed-S-PBNP & Stieger / TS & 2.126e-10 & 6.378e-10 & 3.577e-08 & 7.155e-08 \\
+Fed-S-PBNP & Stieger / EEGPT & 1.833e-08 & 3.666e-08 & 0.02128 & 0.02128 \\
+\bottomrule
+\end{tabularx}
+\tabnote{One-sided $t$ probabilities from the unrounded means, interval widths and pair counts. For each method and endpoint, Holm adjustment covers the four configurations at level 0.05. For the joint task null, the raw $P$ is the larger component $P$. The fidelity test uses a strict alternative of mean MAE below 0.01.}
+\end{table}

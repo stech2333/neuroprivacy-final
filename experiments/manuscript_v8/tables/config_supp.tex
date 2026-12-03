@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Model and local optimization parameters for the cohort-specific analyses.}}\label{tab:config_supp}
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{Feature family} & \textbf{Rank} & \textbf{Head ridge} & \textbf{Offset ridge} & \textbf{Background clients} \\
+\midrule
+OpenBMI & CBraMod & 8 & 0.001 & 0.1 & 12 \\
+Stieger & Tangent space & 16 & 0.001 & 0.1 & 12 \\
+NETBCI & Tangent space & 4 & 0.01 & 0.01 & 7 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Feature norm bound 1.0. Background schedule of 320 optimization steps and 322 secure queries per panel. Task calibration is fitted on device.}
+\end{table}

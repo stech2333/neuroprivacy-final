@@ -1,0 +1,16 @@
+cohort,method,reference,metric,analysis,mean,ci_low,ci_high,n
+OpenBMI,F1,P5,BA,registered_cohort_units,0.0,0.0,0.0,18
+OpenBMI,F1,P5,Brier,registered_cohort_units,1.6012935761045076e-08,-1.6206249249034144e-07,1.940883640124316e-07,18
+OpenBMI,F1,P5,AUROC,registered_cohort_units,0.0,0.0,0.0,18
+OpenBMI,F1,P5,NLL,registered_cohort_units,1.3894693732526305e-07,-4.0619584196994725e-07,6.840897166204733e-07,18
+OpenBMI,F1,P5,probability_MAE,registered_cohort_units,1.8811968923641958e-06,1.5483465488525553e-06,2.214047235875836e-06,18
+Stieger,F1,P5,BA,registered_cohort_units,0.0,0.0,0.0,22
+Stieger,F1,P5,Brier,registered_cohort_units,1.5512414584112344e-07,-5.8777141448937235e-08,3.6902543313118414e-07,22
+Stieger,F1,P5,AUROC,registered_cohort_units,0.0,0.0,0.0,22
+Stieger,F1,P5,NLL,registered_cohort_units,3.3750854868346886e-07,-1.1747282668903699e-07,7.924899240559747e-07,22
+Stieger,F1,P5,probability_MAE,registered_cohort_units,3.1593545740642995e-06,2.7416572699649055e-06,3.5770518781636935e-06,22
+NETBCI,F1,P5,BA,registered_cohort_units,0.0,0.0,0.0,12
+NETBCI,F1,P5,Brier,registered_cohort_units,6.258113592153928e-09,-2.355285269103525e-08,3.6069079875343103e-08,12
+NETBCI,F1,P5,AUROC,registered_cohort_units,0.0,0.0,0.0,12
+NETBCI,F1,P5,NLL,registered_cohort_units,1.4859283840410834e-08,-6.404873289634011e-08,9.376730057716179e-08,12
+NETBCI,F1,P5,probability_MAE,registered_cohort_units,1.6886638661752635e-07,1.2815150505090604e-07,2.0958126818414665e-07,12

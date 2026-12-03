@@ -1,0 +1,101 @@
+{
+  "runner_sha256": "54c892548547e595cf3d4a094100b3c9bfd993cbc980ceddf3081f66f8b97629",
+  "rows": [
+    {
+      "encoder": "TS",
+      "head_dimension": 947,
+      "lambda": 0.001,
+      "pairs": 21,
+      "BA": 0.6543650793650793,
+      "H_minus_W_concordance": 0.4166666666666667
+    },
+    {
+      "encoder": "TS",
+      "head_dimension": 947,
+      "lambda": 0.01,
+      "pairs": 21,
+      "BA": 0.6450396825396825,
+      "H_minus_W_concordance": 0.3333333333333333
+    },
+    {
+      "encoder": "TS",
+      "head_dimension": 947,
+      "lambda": 0.1,
+      "pairs": 21,
+      "BA": 0.6392857142857142,
+      "H_minus_W_concordance": 0.3333333333333333
+    },
+    {
+      "encoder": "TS",
+      "head_dimension": 129,
+      "lambda": 0.001,
+      "pairs": 21,
+      "BA": 0.6230158730158729,
+      "H_minus_W_concordance": 0.2976190476190476
+    },
+    {
+      "encoder": "TS",
+      "head_dimension": 129,
+      "lambda": 0.01,
+      "pairs": 21,
+      "BA": 0.6325396825396825,
+      "H_minus_W_concordance": 0.2619047619047619
+    },
+    {
+      "encoder": "TS",
+      "head_dimension": 129,
+      "lambda": 0.1,
+      "pairs": 21,
+      "BA": 0.6234126984126984,
+      "H_minus_W_concordance": 0.2261904761904762
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 2049,
+      "lambda": 0.001,
+      "pairs": 21,
+      "BA": 0.6494047619047618,
+      "H_minus_W_concordance": 0.34523809523809523
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 2049,
+      "lambda": 0.01,
+      "pairs": 21,
+      "BA": 0.6599206349206348,
+      "H_minus_W_concordance": 0.25
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 2049,
+      "lambda": 0.1,
+      "pairs": 21,
+      "BA": 0.6553571428571427,
+      "H_minus_W_concordance": 0.20238095238095238
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 129,
+      "lambda": 0.001,
+      "pairs": 21,
+      "BA": 0.6418650793650795,
+      "H_minus_W_concordance": 0.27380952380952384
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 129,
+      "lambda": 0.01,
+      "pairs": 21,
+      "BA": 0.6470238095238096,
+      "H_minus_W_concordance": 0.15476190476190477
+    },
+    {
+      "encoder": "EEGPT",
+      "head_dimension": 129,
+      "lambda": 0.1,
+      "pairs": 21,
+      "BA": 0.6543650793650795,
+      "H_minus_W_concordance": 0.11904761904761904
+    }
+  ]
+}

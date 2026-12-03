@@ -1,0 +1,24 @@
+{
+  "background": "direct background fit on the same frozen features and settings",
+  "effects": {
+    "BA": {
+      "mean": -0.02784090909090908,
+      "ci_low": -0.05157528762334629,
+      "ci_high": -0.00410653055847187,
+      "n": 22
+    },
+    "Brier": {
+      "mean": 0.009066096477963954,
+      "ci_low": 0.0032734561650527025,
+      "ci_high": 0.014858736790875206,
+      "n": 22
+    },
+    "NLL": {
+      "mean": 0.020875912217593735,
+      "ci_low": 0.006262825113171713,
+      "ci_high": 0.035488999322015755,
+      "n": 22
+    }
+  },
+  "runner_sha256": "54c892548547e595cf3d4a094100b3c9bfd993cbc980ceddf3081f66f8b97629"
+}

@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Background-head gradient queries under server-side L-BFGS versus 320-round accelerated gradient descent.}}\label{tab:optimizer_revision}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Dim.} & \textbf{AGD} & \textbf{L-BFGS ($\le 2.61\times10^{-6}$)} & \textbf{L-BFGS ($\le 10^{-6}$)} & \textbf{Reduction} & \textbf{C8 MAE ($10^{-6}$)} \\
+\midrule
+OpenBMI / EEGPT & 2049 & 320 & 25 & 26 & 12.8$\times$ & 4.94 \\
+Stieger / TS & 947 & 320 & 23 & 25 & 13.9$\times$ & 5.58 \\
+Stieger / EEGPT & 2049 & 320 & 21 & 21 & 15.2$\times$ & 4.36 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Both optimizers query only the equal-participant mean gradient vector at each round. C8 MAE reports the mean absolute difference in downstream held-out probabilities between L-BFGS (at the matched stationarity threshold) and 320-round AGD.}
+\end{table}

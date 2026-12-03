@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Brier-score gains with own history versus partner history.}}\label{tab:partner_history}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Mean gain} & \textbf{Lower bound} & \textbf{Upper bound} & \textbf{Pairs} \\
+\midrule
+OpenBMI / CBraMod & 0.000807361 & -0.000375811 & 0.001990533 & 18 \\
+OpenBMI / EEGPT & 0.006359132 & -0.000000282 & 0.012718547 & 18 \\
+Stieger / TS & 0.003497455 & 0.000076314 & 0.006918596 & 22 \\
+Stieger / EEGPT & 0.001964360 & -0.000533236 & 0.004461956 & 22 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Positive values favor the user's own history. Bounds give pointwise two-sided 97.5\% paired t intervals. Both histories supply 40 trials with identical calibration and scoring records.}
+\end{table}

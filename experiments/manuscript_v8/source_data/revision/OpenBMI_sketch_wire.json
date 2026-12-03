@@ -1,0 +1,11 @@
+{
+  "background": "direct background fit on the same frozen features and settings",
+  "freeze_sha256": "57082e4cea3a673194e6742088c877618b96984676c1cb21feaaf3e65d625c4c",
+  "runner_sha256": "6347c78257804088a70fd7545ea0bab945078d8acf25a15b6e527546a838a867",
+  "queries": 1,
+  "wire_bytes": 8520876,
+  "max_absolute_quantization_error": 2.584751544229113e-07,
+  "dense_coordinates": 4198401,
+  "sketch_coordinates": 84009,
+  "public_seed": 204820
+}

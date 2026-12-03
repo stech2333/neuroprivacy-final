@@ -1,0 +1,15 @@
+family,id,cohort,units,contrast,null,raw_p,holm_p,role,active_control
+5,K1,Dreyer,25 pairs,Fitted vs held out,Exposure,1.373729650795743e-15,6.868648253978715e-15,Protocol primary,
+5,K2,Dreyer,25 pairs,Adapted vs frozen gap,Depth,6.043440189068754e-10,2.4173760756275015e-09,Protocol primary,
+5,K3,Stieger,22 pairs,Own vs no history,Gain,0.00526707775523319,0.01053415551046638,Protocol primary,
+5,K4,Stieger,22 pairs,Own vs partner,Gain,0.011137066994014263,0.011137066994014263,Protocol primary,
+5,K5,Stieger,22 pairs,Structured vs joint,Joint,3.5863203401451136e-08,1.0758961020435341e-07,Protocol primary,
+9,NK1,OpenBMI,18 pairs,Own vs no history,Gain,4.2253772024346904e-07,3.3803017619477524e-06,Protocol primary,
+9,NK2,OpenBMI,18 pairs,Own vs partner,Gain,0.025347994806916217,0.10139197922766487,Protocol primary,
+9,NK4,OpenBMI,18 pairs,C8 + H40 vs C20,Subst.,1.097971557105335e-08,9.881744013948016e-08,Protocol primary,False
+9,NK1,Stieger,22 pairs,Own vs no history,Gain,0.005268651787105272,0.03161191072263163,Protocol primary,
+9,NK2,Stieger,22 pairs,Own vs partner,Gain,0.011138973733489899,0.05569486866744949,Protocol primary,
+9,NK4,Stieger,22 pairs,C8 + H40 vs C20,Subst.,1.5196286954191127e-05,0.00010637400867933788,Protocol primary,True
+9,NK1,NETBCI,12 users,Own vs no history,Gain,0.040778551227287935,0.1223356536818638,Protocol primary,
+9,NK2,NETBCI,6 pairs,Own vs partner,Gain,0.34926229448536117,0.6985245889707223,Protocol primary,
+9,NK4,NETBCI,12 users,C8 + H40 vs C20,Subst.,0.9221745720321732,0.9221745720321732,Protocol primary,True

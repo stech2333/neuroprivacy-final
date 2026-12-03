@@ -13,6 +13,9 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
+*.safetensors
+*.pkl
+*.joblib
 *.bdf
 *.edf
 *.mat
@@ -28,3 +31,5 @@ results/**/controls_person_*.json
 results/**/rebuilt_prefix/
 results/**/new_w_prefix/
 results/**/fits/
+experiments/manuscript_v8/build/
+**/controlled_features/

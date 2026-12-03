@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Scalar anchor on the development set.}}\label{tab:selection_scalar}
+\begin{tabularx}{\linewidth}{@{}lYYYY@{}}
+\toprule
+\textbf{Value} & \textbf{OpenBMI CBraMod} & \textbf{OpenBMI EEGPT} & \textbf{Stieger TS} & \textbf{Stieger EEGPT} \\
+\midrule
+0.003 & -0.28 / -6.22 / 109.769 & 1.67 / -5.64 / 92.441 & 2.08 / -3.56 / 65.130 & -0.83 / -1.26 / 92.494 \\
+0.01 & -0.56 / -5.28 / 73.837 & 0.83 / -1.72 / 45.184 & 3.75 / -3.00 / 23.284 & 3.33 / -4.40 / 43.661 \\
+0.03 & -2.78 / -1.82 / 45.520 & -1.67 / 1.64 / 18.969 & \textbf{0.42 / 0.53 / 11.973} & \textbf{-0.00 / -1.99 / 14.483} \\
+0.1 & -0.56 / 0.33 / 18.610 & \textbf{-1.67 / 3.76 / 17.917} & -1.25 / 3.86 / 23.004 & -1.67 / 1.09 / 21.539 \\
+0.3 & \textbf{-0.28 / 0.90 / 5.274} & -3.33 / 4.66 / 24.506 & -1.25 / 5.51 / 28.110 & -1.67 / 2.53 / 27.824 \\
+1.0 & 0.28 / 0.98 / 7.245 & -2.50 / 5.09 / 28.345 & -1.25 / 6.25 / 30.266 & -1.25 / 3.13 / 30.415 \\
+3.0 & 0.28 / 0.98 / 9.040 & -3.33 / 5.23 / 29.605 & -0.83 / 6.49 / 30.936 & -1.25 / 3.31 / 31.218 \\
+10.0 & 0.28 / 0.98 / 9.782 & -3.33 / 5.29 / 30.063 & -1.25 / 6.57 / 31.176 & -1.25 / 3.37 / 31.502 \\
+30.0 & 0.28 / 0.98 / 10.002 & -3.33 / 5.30 / 30.195 & -1.25 / 6.60 / 31.245 & -1.25 / 3.39 / 31.584 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Each entry gives the BA difference (pp), Brier difference (in thousandths) and probability MAE (in thousandths) relative to joint fitting, in that order. Bold indicates the selected setting.}
+\end{table}

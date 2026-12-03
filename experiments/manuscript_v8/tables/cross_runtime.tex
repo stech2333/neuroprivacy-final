@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Background protocol and release size in the cross-representation comparison.}}\label{tab:cross_runtime}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Panel} & \textbf{Head dim.} & \textbf{Queries} & \textbf{Protocol bytes} & \textbf{Time (s)} & \textbf{Package bytes} \\
+\midrule
+OpenBMI / CBraMod & 1 & 601 & 322 & 155,276,244 & 318.76 & 30,400 \\
+OpenBMI / CBraMod & 2 & 601 & 322 & 155,276,244 & 329.09 & 30,400 \\
+OpenBMI / CBraMod & 3 & 601 & 322 & 155,276,244 & 318.22 & 30,400 \\
+OpenBMI / EEGPT & 1 & 2049 & 322 & 613,079,736 & 488.55 & 559,104 \\
+Stieger / TS & 1 & 947 & 322 & 228,052,500 & 320.11 & 138,016 \\
+Stieger / EEGPT & 1 & 2049 & 322 & 613,079,736 & 318.43 & 559,104 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Protocol bytes count the background messages over 322 aggregation queries. Package bytes count the subsequent one-way release to the device. Background times refer to the full-roster, single-process Flower SecAgg+ simulation.}
+\end{table}

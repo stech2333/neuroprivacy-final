@@ -1,0 +1,13 @@
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Background-contributor membership-inference audit across head and curvature releases.}}\label{tab:bg_curvature_audit}
+\begin{tabularx}{\linewidth}{@{}Ycccccc@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Rank} & \textbf{Loss ($w_B$)} & \textbf{Loss+$\widetilde{H}_B$} & \textbf{Loss+$H_B$} & \textbf{$\Delta$ vs loss} & \textbf{$\Delta$ vs dense} \\
+\midrule
+ST / TS & $r=16$ & $0.680\;[0.640,\,0.720]$ & $0.757\;[0.722,\,0.793]$ & $0.951\;[0.917,\,0.986]$ & $0.078\;[0.045,\,0.111]$ & $-0.194\;[-0.225,\,-0.163]$ \\
+ST / EEGPT & $r=32$ & $0.610\;[0.525,\,0.696]$ & $0.805\;[0.742,\,0.869]$ & $0.923\;[0.884,\,0.962]$ & $0.195\;[0.122,\,0.269]$ & $-0.118\;[-0.146,\,-0.089]$ \\
+\bottomrule
+\end{tabularx}
+\tabnote{Mean H40-versus-W40 AUROC across the 12 Stieger (ST) background contributors with pointwise 97.5\% paired $t$ intervals. Curvature-augmented scores use a leave-one-client-out logistic adversary combining per-trial loss, curvature projection, inverse-curvature leverage and self-influence. Negative $\Delta$ vs dense values indicate reduced exposure from low-rank compression.}
+\end{table}

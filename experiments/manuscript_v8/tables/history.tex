@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{History source contrasts at C8.}}\label{tab:history}
+\begin{tabularx}{\linewidth}{@{}lYrrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{Own H40 compared with} & \textbf{Brier gain} & \textbf{Units} & \textbf{Holm $P$} \\
+\midrule
+OpenBMI & No history & $0.006999\;[0.004710,\,0.009288]$ & 18 & $3.38\times 10^{-6}$ \\
+ & Matched H40 & $0.002498\;[-0.000422,\,0.005419]$ & 18 & $0.1014$ \\
+Stieger & No history & $0.003752\;[0.000527,\,0.006977]$ & 22 & $0.0316$ \\
+ & Matched H40 & $0.003498\;[0.000076,\,0.006919]$ & 22 & $0.0557$ \\
+NETBCI & No history & $0.001478\;[-0.000521,\,0.003477]$ & 12 & $0.1223$ \\
+ & Matched H40 & $0.000556\;[-0.003728,\,0.004840]$ & 6 & $0.6985$ \\
+\bottomrule
+\end{tabularx}
+\tabnote{Cohort-specific settings from Table S9 apply to the rows in this table. Mean and 97.5\% t interval. Positive gains are Brier decreases with own history. Units are participant pairs except NETBCI versus no history, which uses participants. The table reports directional tests from the shared nine-test Holm family.}
+\end{table}

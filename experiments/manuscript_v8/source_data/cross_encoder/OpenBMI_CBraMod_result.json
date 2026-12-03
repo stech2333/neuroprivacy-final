@@ -1,0 +1,421 @@
+{
+  "people": 36,
+  "pairs": 18,
+  "arms": {
+    "No History": {
+      "BA": {
+        "mean": 0.6782407407407407,
+        "ci_low": 0.6312805976746393,
+        "ci_high": 0.7252008838068421,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.21611809662373005,
+        "ci_low": 0.18957214013298448,
+        "ci_high": 0.24266405311447561,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7287037037037036,
+        "ci_low": 0.6708317238619806,
+        "ci_high": 0.7865756835454266,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.009958662390128794,
+        "ci_low": 0.00793027155121508,
+        "ci_high": 0.011987053229042508,
+        "n": 18
+      }
+    },
+    "Local-LR": {
+      "BA": {
+        "mean": 0.6546296296296296,
+        "ci_low": 0.5896382776991016,
+        "ci_high": 0.7196209815601575,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.20939542373182798,
+        "ci_low": 0.18127672399179984,
+        "ci_high": 0.23751412347185613,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7144444444444444,
+        "ci_low": 0.6459687358684975,
+        "ci_high": 0.7829201530203914,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.10072163380151433,
+        "ci_low": 0.08684178538548389,
+        "ci_high": 0.11460148221754478,
+        "n": 18
+      }
+    },
+    "Exact Shared": {
+      "BA": {
+        "mean": 0.6768518518518518,
+        "ci_low": 0.6283570698952725,
+        "ci_high": 0.7253466338084311,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.21432634066531187,
+        "ci_low": 0.1879293156659842,
+        "ci_high": 0.24072336566463953,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7275,
+        "ci_low": 0.6694626913244295,
+        "ci_high": 0.7855373086755706,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n": 18
+      }
+    },
+    "Scalar Anchor": {
+      "BA": {
+        "mean": 0.6782407407407407,
+        "ci_low": 0.6297012106655058,
+        "ci_high": 0.7267802708159756,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.2146882216623133,
+        "ci_low": 0.18809021192727615,
+        "ci_high": 0.24128623139735045,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7278703703703704,
+        "ci_low": 0.6699773071442912,
+        "ci_high": 0.7857634335964496,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.0045530140860680695,
+        "ci_low": 0.0037299579183960128,
+        "ci_high": 0.005376070253740126,
+        "n": 18
+      }
+    },
+    "Fed-S-PBNP": {
+      "BA": {
+        "mean": 0.6773148148148148,
+        "ci_low": 0.6301313435972906,
+        "ci_high": 0.724498286032339,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.21422170149981812,
+        "ci_low": 0.1878073480210856,
+        "ci_high": 0.24063605497855065,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7284259259259259,
+        "ci_low": 0.6701450976483919,
+        "ci_high": 0.7867067542034599,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.0011882951514586623,
+        "ci_low": 0.0009275226048195534,
+        "ci_high": 0.001449067698097771,
+        "n": 18
+      }
+    },
+    "Matched History": {
+      "BA": {
+        "mean": 0.6777777777777777,
+        "ci_low": 0.6314093991681812,
+        "ci_high": 0.7241461563873742,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.21502906253169837,
+        "ci_low": 0.18883058050797055,
+        "ci_high": 0.2412275445554262,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7276851851851851,
+        "ci_low": 0.6691024211317544,
+        "ci_high": 0.7862679492386158,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.010367759437556932,
+        "ci_low": 0.008184212349343696,
+        "ci_high": 0.012551306525770169,
+        "n": 18
+      }
+    },
+    "No History C20": {
+      "BA": {
+        "mean": 0.6722222222222223,
+        "ci_low": 0.6273262326858204,
+        "ci_high": 0.7171182117586241,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.21358447601831643,
+        "ci_low": 0.18772877699767587,
+        "ci_high": 0.23944017503895698,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.7308333333333333,
+        "ci_low": 0.6743865875083822,
+        "ci_high": 0.7872800791582845,
+        "n": 18
+      }
+    }
+  },
+  "method_vs_exact": {
+    "Fed-S-PBNP": {
+      "BA": {
+        "mean": 0.00046296296296296287,
+        "ci_low": -0.003039113033541723,
+        "ci_high": 0.003965038959467649,
+        "n": 18
+      },
+      "Brier": {
+        "mean": -0.00010463916549376347,
+        "ci_low": -0.0002065788006660506,
+        "ci_high": -2.6995303214763446e-06,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.0009259259259259242,
+        "ci_low": -0.00052617121756776,
+        "ci_high": 0.0023780230694196085,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.0011882951514586623,
+        "ci_low": 0.0009275226048195534,
+        "ci_high": 0.001449067698097771,
+        "n": 18
+      }
+    },
+    "Scalar Anchor": {
+      "BA": {
+        "mean": 0.00138888888888889,
+        "ci_low": -0.0020250704449681963,
+        "ci_high": 0.004802848222745976,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.0003618809970014508,
+        "ci_low": -0.00010567968335254346,
+        "ci_high": 0.0008294416773554452,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.00037037037037034964,
+        "ci_low": -0.0014901386910763596,
+        "ci_high": 0.002230879431817059,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.0045530140860680695,
+        "ci_low": 0.0037299579183960128,
+        "ci_high": 0.005376070253740126,
+        "n": 18
+      }
+    },
+    "Local-LR": {
+      "BA": {
+        "mean": -0.022222222222222223,
+        "ci_low": -0.05595778247368538,
+        "ci_high": 0.01151333802924093,
+        "n": 18
+      },
+      "Brier": {
+        "mean": -0.004930916933483892,
+        "ci_low": -0.015059503009664608,
+        "ci_high": 0.005197669142696824,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": -0.013055555555555555,
+        "ci_low": -0.03228029634181017,
+        "ci_high": 0.006169185230699063,
+        "n": 18
+      },
+      "MAE_vs_Exact_Shared": {
+        "mean": 0.10072163380151433,
+        "ci_low": 0.08684178538548389,
+        "ci_high": 0.11460148221754478,
+        "n": 18
+      }
+    }
+  },
+  "gates": {
+    "Fed-S-PBNP": {
+      "task_noninferiority": true,
+      "prediction_fidelity": true
+    },
+    "Scalar Anchor": {
+      "task_noninferiority": true,
+      "prediction_fidelity": true
+    },
+    "Local-LR": {
+      "task_noninferiority": false,
+      "prediction_fidelity": false
+    }
+  },
+  "history": {
+    "own_minus_no_history": {
+      "BA": {
+        "mean": -0.0009259259259259273,
+        "ci_low": -0.0070975239364917,
+        "ci_high": 0.005245672084639845,
+        "n": 18
+      },
+      "Brier": {
+        "mean": -0.0018963951239119462,
+        "ci_low": -0.002844928622714999,
+        "ci_high": -0.0009478616251088934,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": -0.0002777777777777811,
+        "ci_low": -0.0037554061734975247,
+        "ci_high": 0.003199850617941962,
+        "n": 18
+      }
+    },
+    "own_minus_matched_history": {
+      "BA": {
+        "mean": -0.0004629629629629598,
+        "ci_low": -0.005821957364063842,
+        "ci_high": 0.004896031438137921,
+        "n": 18
+      },
+      "Brier": {
+        "mean": -0.0008073610318802547,
+        "ci_low": -0.0019905326110187596,
+        "ci_high": 0.0003758105472582501,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": 0.0007407407407407363,
+        "ci_low": -0.0022987947753036076,
+        "ci_high": 0.00378027625678508,
+        "n": 18
+      }
+    },
+    "own_Brier_skill_vs_no_history": 0.008774809483972246,
+    "own_Brier_skill_vs_matched_history": 0.0037546600555971033,
+    "own_improved_fraction_vs_no_history": 0.6944444444444444,
+    "own_improved_fraction_vs_matched_history": 0.5555555555555556,
+    "C8_own_minus_C20_no_history": {
+      "BA": {
+        "mean": 0.005092592592592583,
+        "ci_low": -0.0073152359902113676,
+        "ci_high": 0.017500421175396533,
+        "n": 18
+      },
+      "Brier": {
+        "mean": 0.0006372254815016904,
+        "ci_low": -0.002793966999775319,
+        "ci_high": 0.0040684179627787,
+        "n": 18
+      },
+      "AUROC": {
+        "mean": -0.002407407407407403,
+        "ci_low": -0.012808555173421316,
+        "ci_high": 0.00799374035860651,
+        "n": 18
+      }
+    },
+    "C20_control_active": true,
+    "calibration_substitution_pass": true
+  },
+  "scalar_minus_structured_MAE": {
+    "mean": 0.0033647189346094064,
+    "ci_low": 0.002642702619106913,
+    "ci_high": 0.004086735250111899,
+    "n": 18
+  },
+  "dataset": "OpenBMI",
+  "encoder": "CBraMod",
+  "selection": {
+    "lambda": 0.01,
+    "rank": 4,
+    "gamma": 0.3
+  },
+  "freeze_sha256": "3a4a2e1cc7f1a310acb50621db7a11f8e5cb59172f349fbb25b31fb71f35dde4",
+  "engineering": [
+    {
+      "background_seconds": 318.7583463000001,
+      "protocol": "Flower SecAgg+ four stages, full roster, single-process serialized transport",
+      "queries": 322,
+      "communication_bytes": 155276244,
+      "protocol_robust_gradient_residual_l2": 1.3927239594903141e-06,
+      "fixed_point_step": 4.768371582036019e-07,
+      "curvature_array_bytes": 24072,
+      "head_package_bytes": 30400,
+      "shared_package_sha256": "49e06f68d13eb5b98de6185dc70f5c7f62d8ccc5221155bc21d1ca94c7248aa7",
+      "package_invariant": true,
+      "shared_probe_max_delta": 0.0,
+      "shared_probe_count": 64,
+      "exact_shared_mean_probe_MAE": 0.0034699114133697217,
+      "own_vs_matched_local_MAE": 0.012925890924546136,
+      "background_queries_during_target_fitting": 0,
+      "dimension": 601,
+      "dense_curvature_bytes": 2889608,
+      "curvature_storage_reduction": 0.9916694582794622
+    },
+    {
+      "background_seconds": 329.0889597999999,
+      "protocol": "Flower SecAgg+ four stages, full roster, single-process serialized transport",
+      "queries": 322,
+      "communication_bytes": 155276244,
+      "protocol_robust_gradient_residual_l2": 1.3932329879989927e-06,
+      "fixed_point_step": 4.768371582036019e-07,
+      "curvature_array_bytes": 24072,
+      "head_package_bytes": 30400,
+      "shared_package_sha256": "811aebdace871c3b0418bc5b360350c3b33aff2aba6976e65a613020fe0f159f",
+      "package_invariant": true,
+      "shared_probe_max_delta": 0.0,
+      "shared_probe_count": 64,
+      "exact_shared_mean_probe_MAE": 0.0031475979576155214,
+      "own_vs_matched_local_MAE": 0.010082637566425202,
+      "background_queries_during_target_fitting": 0,
+      "dimension": 601,
+      "dense_curvature_bytes": 2889608,
+      "curvature_storage_reduction": 0.9916694582794622
+    },
+    {
+      "background_seconds": 318.2221405,
+      "protocol": "Flower SecAgg+ four stages, full roster, single-process serialized transport",
+      "queries": 322,
+      "communication_bytes": 155276244,
+      "protocol_robust_gradient_residual_l2": 1.384396076527228e-06,
+      "fixed_point_step": 4.768371582036019e-07,
+      "curvature_array_bytes": 24072,
+      "head_package_bytes": 30400,
+      "shared_package_sha256": "65f936b1f9081679c83b30aff0380b09429c9c01bc761c1c60e3ab0b79cc2fc2",
+      "package_invariant": true,
+      "shared_probe_max_delta": 0.0,
+      "shared_probe_count": 64,
+      "exact_shared_mean_probe_MAE": 0.0031677195488230303,
+      "own_vs_matched_local_MAE": 0.00965393073257939,
+      "background_queries_during_target_fitting": 0,
+      "dimension": 601,
+      "dense_curvature_bytes": 2889608,
+      "curvature_storage_reduction": 0.9916694582794622
+    }
+  ],
+  "privacy_record_roles": null
+}

@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Background communication and local head fitting.}}\label{tab:runtime}
+\begin{tabularx}{\linewidth}{@{}lrrYrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{Panel} & \textbf{Head bytes} & \textbf{Protocol bytes} & \textbf{Background (s)} & \textbf{Local fit (ms)} \\
+\midrule
+OpenBMI & 1 & 49,664 & 155,276,244 & 261.56 & 0.410 \\
+OpenBMI & 2 & 49,664 & 155,276,244 & 246.68 & 0.394 \\
+OpenBMI & 3 & 49,664 & 155,276,244 & 246.82 & 0.414 \\
+Stieger & 1 & 138,016 & 228,052,500 & 264.38 & 0.576 \\
+NETBCI & 1 & 3,760 & 30,899,554 & 75.05 & 0.268 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Cohort-specific settings from Table S9 apply to the rows in this table. Protocol bytes sum serialized messages for the background run, with 322 queries per panel. Head bytes include the task head and summary, plus package metadata. Local values are mean head-fit durations in the logged implementation. Calibration, feature extraction and device or network delays are outside the timed local head fit.}
+\end{table}

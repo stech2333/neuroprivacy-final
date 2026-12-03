@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Analysis units, hypotheses and decision rules.}}\label{tab:inference_scope}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.16\linewidth}YY@{}}
+\toprule
+\textbf{Analysis} & \textbf{Unit} & \textbf{Null or reference} & \textbf{Inference and scope} \\
+\midrule
+Own history vs no or partner history (Fig.~2b,c) & 18 OpenBMI or 22 Stieger pairs & Mean Brier gain \(\leq 0\) for each comparison. & Report whether the lower bound exceeds zero. Each contrast has a pointwise 97.5\% \(t\) interval. \\
+C8 vs C20 (Fig.~2e,f) & Same task pairs & \(\Delta\mathrm{BA}\leq-0.03\) or \(\Delta\mathrm{Brier}\geq0.005\). & Both task limits and the C20 active-control rule must hold. Evaluate each configuration with pointwise 97.5\% intervals. \\
+Fixed-feature exposure (Fig.~3a--c) & 18 OpenBMI or 21 Stieger pairs & Balanced source reference of 50\%. Zero for H--W, W--R and the paired pipeline difference in H--W. & Pointwise 97.5\% pair-bootstrap intervals. Use the signed interval for each contrast. \\
+Matched H40 exposure (Fig.~5a) & 22 Stieger or 6 NETBCI pairs & Balanced source reference of 50\% for a fixed shared head. & Descriptive 97.5\% pair-bootstrap intervals for the exact fit. The fixed-head reference follows from the two allocations. \\
+Shared output check (Fig.~5b,c) & Six fitted panels & Exact equality for released bytes and shared probes after history substitution. & Implementation checks and descriptive local and joint-fit prediction changes. \\
+Task scores vs joint fit (Fig.~5d,e and Table~2) & Task pairs & \(\Delta\mathrm{BA}\leq-0.03\) or \(\Delta\mathrm{Brier}\geq0.005\). & Require both margins with pointwise 97.5\% \(t\) intervals, by method and configuration. \\
+Prediction fidelity (Figs.~5f and 6a, Table~2) & Task pairs & Probability MAE threshold of 0.01. & The pointwise 97.5\% \(t\) upper bound must be at most 0.01. \\
+Scalar vs structured (Fig.~6b) & Task pairs & Zero paired reduction in MAE. & Pointwise 97.5\% \(t\) intervals. Local-LR BA differences in the text are differences of means. \\
+Internally prespecified tests (Table~S11) & Pairs or participants, as indexed in Table~S11 & Exposure, Brier gain and joint or calibration comparisons. & One-sided tests with Holm adjustment within the original five- and nine-test families. \\
+\bottomrule
+\end{tabularx}
+\tabnote{Cross-representation intervals summarize individual contrasts. Decision counts report observed passes across evaluated configurations. The two original Holm families define the multiplicity-controlled tests.}
+\end{table}

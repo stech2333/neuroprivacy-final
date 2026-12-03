@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Rank sensitivity of the structured curvature summary.}}\label{tab:rank}
+\begin{tabular}{@{}lrrrrrc@{}}
+\toprule
+\textbf{Cohort} & \textbf{Rank} & \textbf{Curvature bytes} & \textbf{MAE [97.5\% upper]} & \textbf{BA} & \textbf{Brier} & \textbf{MAE $\leq$ 0.01} \\
+\midrule
+OpenBMI & 2 & 14,440 & 0.05900 [0.07160] & 0.67546 & 0.22037 & No \\
+ & 4 & 24,072 & 0.01703 [0.02043] & 0.67454 & 0.22878 & No \\
+ & \textbf{8} & 43,336 & 0.00627 [0.00760] & 0.67222 & 0.23025 & Yes \\
+ & 16 & 81,864 & 0.00274 [0.00356] & 0.67176 & 0.23058 & Yes \\
+ & 32 & 158,920 & 0.00207 [0.00284] & 0.67222 & 0.23056 & Yes \\
+ & 64 & 313,032 & 0.00200 [0.00280] & 0.67176 & 0.23056 & Yes \\
+\addlinespace[2pt]
+Stieger & 2 & 22,744 & 0.01123 [0.01266] & 0.65284 & 0.21331 & No \\
+ & 4 & 37,912 & 0.01081 [0.01226] & 0.65795 & 0.21329 & No \\
+ & 8 & 68,248 & 0.01009 [0.01138] & 0.65682 & 0.21329 & No \\
+ & \textbf{16} & 128,920 & 0.00747 [0.00823] & 0.65739 & 0.21304 & Yes \\
+ & 32 & 250,264 & 0.00507 [0.00561] & 0.65625 & 0.21334 & Yes \\
+ & 64 & 492,952 & 0.00287 [0.00321] & 0.65398 & 0.21324 & Yes \\
+\addlinespace[2pt]
+NETBCI & 2 & 1,120 & 0.00349 [0.00453] & 0.69028 & 0.20552 & Yes \\
+ & \textbf{4} & 1,872 & 0.00276 [0.00356] & 0.68889 & 0.20597 & Yes \\
+ & 8 & 3,376 & 0.00154 [0.00212] & 0.69028 & 0.20631 & Yes \\
+ & 16 & 6,384 & 0.00059 [0.00075] & 0.68889 & 0.20612 & Yes \\
+ & 32 & 12,400 & 0.00011 [0.00015] & 0.68889 & 0.20608 & Yes \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\tabnote{Cohort-specific settings from Table S9 apply to the rows in this table. The centralized structured summary is substituted into the background-anchored objective and scored against exact shared fitting at C8, the budget of the matched evaluation; the archived ablation in Supplementary Table S7 reports C20 for OpenBMI. Bold marks the rank used in Supplementary Table S9. Curvature bytes count the $dr+r+d$ stored entries. Evaluation data informed the OpenBMI and Stieger ranks. NETBCI used background development data.}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Curvature approximation at the registered cohort budgets.}}\label{tab:curvature}
+\begin{tabularx}{\linewidth}{@{}llYrrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{Budget} & \textbf{Curvature} & \textbf{Bytes} & \textbf{MAE UCB} & \textbf{Joint criteria} \\
+\midrule
+OpenBMI & C20 & Isotropic & 8 & 0.084892 & No \\
+ & C20 & Diagonal & 4,808 & 0.085618 & No \\
+ & C20 & Dense & 2,889,608 & 0.002976 & Yes \\
+ & C20 & Rank + diagonal & 43,336 & 0.007615 & Yes \\
+\addlinespace[3pt]
+Stieger & C8 & Isotropic & 8 & 0.013789 & No \\
+ & C8 & Diagonal & 7,576 & 0.013803 & No \\
+ & C8 & Dense & 7,174,472 & 0.000252 & Yes \\
+ & C8 & Rank + diagonal & 128,920 & 0.008229 & Yes \\
+\addlinespace[3pt]
+NETBCI & C8 & Isotropic & 8 & 0.008036 & Yes \\
+ & C8 & Diagonal & 368 & 0.008108 & Yes \\
+ & C8 & Dense & 16,928 & 0.000139 & Yes \\
+ & C8 & Rank + diagonal & 1,872 & 0.003456 & Yes \\
+\bottomrule
+\end{tabularx}
+\tabnote{Cohort-specific settings from Table S9 apply to the rows in this table. Upper bounds come from 97.5\% intervals on prediction MAE relative to exact shared fitting. Curvature storage counts only the arrays. Ranks are 8, 16 and 4 for OpenBMI, Stieger and NETBCI.}
+\end{table}

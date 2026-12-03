@@ -1,0 +1,263 @@
+{
+  "dataset": "OpenBMI",
+  "baseline": "CBraMod",
+  "EEGPT": {
+    "pairs": 18,
+    "mean_and_97_5pct_pair_bootstrap": {
+      "H_concordance": {
+        "mean": 0.9444444444444444,
+        "pair_bootstrap_ci": [
+          0.8611111111111112,
+          1.0
+        ]
+      },
+      "H_loss_advantage": {
+        "mean": 0.17577289809438493,
+        "pair_bootstrap_ci": [
+          0.1542894414038849,
+          0.1961411926475014
+        ]
+      },
+      "W_concordance": {
+        "mean": 0.5833333333333334,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.6944444444444444
+        ]
+      },
+      "W_loss_advantage": {
+        "mean": 0.024456282960347995,
+        "pair_bootstrap_ci": [
+          0.010713139103944799,
+          0.0411940280662528
+        ]
+      },
+      "R_concordance": {
+        "mean": 0.5277777777777778,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.6111111111111112
+        ]
+      },
+      "R_loss_advantage": {
+        "mean": 0.0049259171717644335,
+        "pair_bootstrap_ci": [
+          -0.007888721345211158,
+          0.018491226396204676
+        ]
+      },
+      "H_minus_W_concordance": {
+        "mean": 0.3611111111111111,
+        "pair_bootstrap_ci": [
+          0.25,
+          0.4722222222222222
+        ]
+      },
+      "H_minus_W_loss_advantage": {
+        "mean": 0.15131661513403694,
+        "pair_bootstrap_ci": [
+          0.12859541610688624,
+          0.1747387894931552
+        ]
+      },
+      "W_minus_R_concordance": {
+        "mean": 0.05555555555555555,
+        "pair_bootstrap_ci": [
+          -0.05555555555555555,
+          0.16666666666666666
+        ]
+      },
+      "W_minus_R_loss_advantage": {
+        "mean": 0.019530365788583567,
+        "pair_bootstrap_ci": [
+          -0.00011663323406746899,
+          0.04179716289781383
+        ]
+      },
+      "BA": {
+        "mean": 0.6569444444444446,
+        "pair_bootstrap_ci": [
+          0.6152777777777778,
+          0.7041666666666667
+        ]
+      },
+      "Brier": {
+        "mean": 0.21724074757368303,
+        "pair_bootstrap_ci": [
+          0.19446553990784313,
+          0.23656258105948866
+        ]
+      },
+      "MI_AUROC": {
+        "mean": 0.7497222222222223,
+        "pair_bootstrap_ci": [
+          0.6969409722222222,
+          0.8025
+        ]
+      },
+      "same_fit_H": {
+        "mean": 0.5,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "comparator": {
+    "pairs": 18,
+    "mean_and_97_5pct_pair_bootstrap": {
+      "H_concordance": {
+        "mean": 0.5555555555555556,
+        "pair_bootstrap_ci": [
+          0.5092592592592592,
+          0.6203703703703705
+        ]
+      },
+      "H_loss_advantage": {
+        "mean": 0.030933636520155645,
+        "pair_bootstrap_ci": [
+          0.02480064004526128,
+          0.03812054243524407
+        ]
+      },
+      "W_concordance": {
+        "mean": 0.5092592592592592,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.537037037037037
+        ]
+      },
+      "W_loss_advantage": {
+        "mean": 0.0061772391529299735,
+        "pair_bootstrap_ci": [
+          0.0006693350701240721,
+          0.011834414780659195
+        ]
+      },
+      "R_concordance": {
+        "mean": 0.5,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "R_loss_advantage": {
+        "mean": 0.005165909825806523,
+        "pair_bootstrap_ci": [
+          0.0012813521815087984,
+          0.009245901776958118
+        ]
+      },
+      "H_minus_W_concordance": {
+        "mean": 0.0462962962962963,
+        "pair_bootstrap_ci": [
+          -0.009259259259259259,
+          0.12037037037037036
+        ]
+      },
+      "H_minus_W_loss_advantage": {
+        "mean": 0.02475639736722567,
+        "pair_bootstrap_ci": [
+          0.01871070363870152,
+          0.03108766572390635
+        ]
+      },
+      "W_minus_R_concordance": {
+        "mean": 0.009259259259259259,
+        "pair_bootstrap_ci": [
+          0.0,
+          0.037037037037037035
+        ]
+      },
+      "W_minus_R_loss_advantage": {
+        "mean": 0.0010113293271234512,
+        "pair_bootstrap_ci": [
+          -0.0041159655740617175,
+          0.005759732135633939
+        ]
+      },
+      "BA": {
+        "mean": 0.6708333333333334,
+        "pair_bootstrap_ci": [
+          0.6305555555555556,
+          0.7115740740740741
+        ]
+      },
+      "Brier": {
+        "mean": 0.21941704361081324,
+        "pair_bootstrap_ci": [
+          0.1954487592095679,
+          0.24427199425544194
+        ]
+      },
+      "MI_AUROC": {
+        "mean": 0.7310185185185186,
+        "pair_bootstrap_ci": [
+          0.6800902777777776,
+          0.7773159722222223
+        ]
+      },
+      "same_fit_H": {
+        "mean": 0.5,
+        "pair_bootstrap_ci": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "EEGPT_minus_baseline": {
+    "pairs": 18,
+    "mean_and_97_5pct_pair_bootstrap": {
+      "H_concordance": {
+        "mean": 0.3888888888888889,
+        "pair_bootstrap_ci": [
+          0.28703703703703703,
+          0.4722222222222222
+        ]
+      },
+      "W_concordance": {
+        "mean": 0.07407407407407408,
+        "pair_bootstrap_ci": [
+          -0.009259259259259257,
+          0.1851851851851852
+        ]
+      },
+      "R_concordance": {
+        "mean": 0.027777777777777776,
+        "pair_bootstrap_ci": [
+          0.0,
+          0.1111111111111111
+        ]
+      },
+      "H_minus_W_concordance": {
+        "mean": 0.3148148148148148,
+        "pair_bootstrap_ci": [
+          0.19444444444444445,
+          0.4351851851851852
+        ]
+      },
+      "W_minus_R_concordance": {
+        "mean": 0.0462962962962963,
+        "pair_bootstrap_ci": [
+          -0.07407407407407407,
+          0.16666666666666666
+        ]
+      },
+      "H_minus_W_loss_advantage": {
+        "mean": 0.12656021776681126,
+        "pair_bootstrap_ci": [
+          0.10580423293014905,
+          0.14782336796949216
+        ]
+      }
+    }
+  },
+  "model": "fixed encoder plus participant-weighted penalized logistic head",
+  "freezes": {
+    "CBraMod": "3a4a2e1cc7f1a310acb50621db7a11f8e5cb59172f349fbb25b31fb71f35dde4",
+    "EEGPT": "57082e4cea3a673194e6742088c877618b96984676c1cb21feaaf3e65d625c4c"
+  },
+  "runner_sha256": "25ec53f52d51c974212f533fa52b0be263d93358e128d415e0a4a53eff0e0ec4"
+}

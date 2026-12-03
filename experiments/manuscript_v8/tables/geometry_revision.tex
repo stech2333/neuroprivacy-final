@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{\textbf{Sketch and covariance-recentering comparisons at C8.}}\label{tab:geometry_revision}
+\begin{tabularx}{\linewidth}{@{}llYYY@{}}
+\toprule
+\textbf{Pipeline} & \textbf{Control} & \textbf{BA (pp)} & \textbf{Brier ($10^{-3}$)} & \textbf{MAE ($10^{-3}$)} \\
+\midrule
+OpenBMI / EEGPT & Sketch & $-0.56\;[-1.62,\,0.50]$ & $0.503\;[-0.339,\,1.344]$ & $8.333\;[7.114,\,9.552]$ \\
+Stieger / TS & Sketch & $-0.28\;[-1.03,\,0.46]$ & $0.327\;[-0.063,\,0.718]$ & $5.891\;[4.955,\,6.827]$ \\
+Stieger / EEGPT & Sketch & $-0.11\;[-0.80,\,0.57]$ & $0.096\;[-0.606,\,0.798]$ & $10.583\;[8.904,\,12.262]$ \\
+Stieger TS & Recentering & $-2.78\;[-5.16,\,-0.41]$ & $9.066\;[3.273,\,14.859]$ & \textemdash \\
+NETBCI TS & Recentering & $0.14\;[-3.03,\,3.31]$ & $3.772\;[-8.040,\,15.584]$ & \textemdash \\
+\bottomrule
+\end{tabularx}
+\tabnote{Differences from the unmodified structured fit, with pointwise 97.5\% intervals. Sketch comparisons use a common direct background head. BA and Brier differences are signed. MAE compares two probability vectors on identical held-out inputs. NETBCI averages days within 12 participants.}
+\end{table}

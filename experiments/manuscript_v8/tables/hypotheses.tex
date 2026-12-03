@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Prespecified tests in the two internally frozen Holm families.}}\label{tab:hypotheses}
+\begin{tabularx}{\linewidth}{@{}rlllYlrr@{}}
+\toprule
+\textbf{Family size} & \textbf{ID} & \textbf{Cohort} & \textbf{Unit} & \textbf{Contrast} & \textbf{Null} & \textbf{Raw $P$} & \textbf{Holm $P$} \\
+\midrule
+5 & K1 & Dreyer & 25 pairs & Fitted vs held out & Exposure & $1.37\times 10^{-15}$ & $6.87\times 10^{-15}$ \\
+5 & K2 & Dreyer & 25 pairs & Adapted vs frozen gap & Depth & $6.04\times 10^{-10}$ & $2.42\times 10^{-9}$ \\
+5 & K3 & Stieger & 22 pairs & Own vs no history & Gain & $0.0053$ & $0.0105$ \\
+5 & K4 & Stieger & 22 pairs & Own vs partner & Gain & $0.0111$ & $0.0111$ \\
+5 & K5 & Stieger & 22 pairs & Structured vs joint & Joint & $3.59\times 10^{-8}$ & $1.08\times 10^{-7}$ \\
+\addlinespace[3pt]
+9 & NK1 & OpenBMI & 18 pairs & Own vs no history & Gain & $4.23\times 10^{-7}$ & $3.38\times 10^{-6}$ \\
+9 & NK2 & OpenBMI & 18 pairs & Own vs partner & Gain & $0.0253$ & $0.1014$ \\
+9 & NK4 & OpenBMI & 18 pairs & C8 + H40 vs C20 & Subst. & $1.10\times 10^{-8}$ & $9.88\times 10^{-8}$ \\
+9 & NK1 & Stieger & 22 pairs & Own vs no history & Gain & $0.0053$ & $0.0316$ \\
+9 & NK2 & Stieger & 22 pairs & Own vs partner & Gain & $0.0111$ & $0.0557$ \\
+9 & NK4 & Stieger & 22 pairs & C8 + H40 vs C20 & Subst. & $1.52\times 10^{-5}$ & $1.06\times 10^{-4}$ \\
+9 & NK1 & NETBCI & 12 users & Own vs no history & Gain & $0.0408$ & $0.1223$ \\
+9 & NK2 & NETBCI & 6 pairs & Own vs partner & Gain & $0.3493$ & $0.6985$ \\
+9 & NK4 & NETBCI & 12 users & C8 + H40 vs C20 & Subst. & $0.9222$ & $0.9222$ \\
+\bottomrule
+\end{tabularx}
+\tabnote{All rows are primary tests within their own protocol. Exposure and Depth test a mean H--W gap or a mean adapted-minus-frozen gap difference $\leq 0$. Gain tests a mean Brier improvement $\leq 0$. Joint tests the union of $\Delta\mathrm{BA}\leq-0.03$, $\Delta\mathrm{Brier}\geq0.005$ or probability MAE $\geq0.01$. Subst. uses the first two boundaries for H40 + C8 against H0 + C20. The raw joint or substitution $P$ is the largest component $P$. Under the Table S9 settings, OpenBMI passed the substitution interval gates but its C20 reference did not meet the active-control criteria. Only Stieger passed both. The nine-test family also prespecified a minimum observed Brier gain of 0.001 for history contrasts. Source accuracy in the matched H40 evaluation, scalar and rank comparisons and engineering measurements are descriptive.}
+\end{table}

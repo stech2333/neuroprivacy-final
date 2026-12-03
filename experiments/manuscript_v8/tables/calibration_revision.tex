@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{\textbf{Calibration contrasts against H0 + C20 in the same protocol.}}\label{tab:calibration_revision}
+\begin{tabularx}{\linewidth}{@{}llYYYc@{}}
+\toprule
+\textbf{Pipeline} & \textbf{C8 arm} & \textbf{BA (pp)} & \textbf{Brier ($10^{-3}$)} & \textbf{NLL ($10^{-3}$)} & \textbf{Task} \\
+\midrule
+OpenBMI / EEGPT & Offset, H0 & $-0.28\;[-2.71,\,2.15]$ & $4.245\;[0.536,\,7.954]$ & $8.801\;[0.712,\,16.889]$ & No \\
+OpenBMI / EEGPT & Full head, H0 & $-0.14\;[-3.60,\,3.32]$ & $0.424\;[-4.074,\,4.923]$ & $0.565\;[-9.131,\,10.261]$ & No \\
+OpenBMI / EEGPT & Full head, H40 & $0.14\;[-2.90,\,3.18]$ & $0.974\;[-4.457,\,6.405]$ & $1.968\;[-9.612,\,13.548]$ & No \\
+Stieger / TS & Offset, H0 & $-0.28\;[-1.87,\,1.30]$ & $0.444\;[-2.040,\,2.929]$ & $0.595\;[-4.811,\,6.001]$ & Yes \\
+Stieger / TS & Full head, H0 & $-1.19\;[-2.63,\,0.24]$ & $3.066\;[0.209,\,5.924]$ & $6.566\;[0.095,\,13.037]$ & No \\
+Stieger / TS & Full head, H40 & $-0.34\;[-2.56,\,1.88]$ & $2.147\;[-0.955,\,5.248]$ & $4.997\;[-1.814,\,11.809]$ & No \\
+Stieger / EEGPT & Offset, H0 & $0.63\;[-0.92,\,2.17]$ & $1.171\;[-2.782,\,5.123]$ & $2.798\;[-6.258,\,11.854]$ & No \\
+Stieger / EEGPT & Full head, H0 & $-0.28\;[-2.00,\,1.43]$ & $3.878\;[0.072,\,7.685]$ & $8.689\;[0.363,\,17.015]$ & No \\
+Stieger / EEGPT & Full head, H40 & $0.28\;[-0.99,\,1.55]$ & $1.403\;[-1.228,\,4.034]$ & $3.444\;[-2.704,\,9.592]$ & Yes \\
+\bottomrule
+\end{tabularx}
+\tabnote{Pointwise 97.5\% paired $t$ intervals. Every C20 reference met the active-control rule. The task column requires both BA and Brier margins. Both calibration protocols use the same direct background fit.}
+\end{table}

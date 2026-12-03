@@ -1,0 +1,27 @@
+version: '2.0'
+status: frozen_before_supplementary_scoring
+scope: trusted_local_research
+cohorts:
+  OpenBMI: {people: 36, pairs: 18, seeds: 3, registered_C: 20, U: 20, H80: false}
+  Stieger: {people: 44, pairs: 22, seeds: 1, registered_C: 8, U: 40, H80: true}
+  NETBCI: {people: 12, pairs: 6, seeds: 1, registered_C: 8, U: 20, H80: false}
+calibration: [4, 8, 20]
+history_dose: [0, 20, 40, 80]
+calibration_rule: first per class within original eligible pre-U block
+calibration_primary: H40 own C8 versus H0 C20
+calibration_admission: C20 no-history BA mean at least 0.55, BA CI lower above 0.50 and Brier CI upper below 0.25
+source_eligibility: three independent authorized source-history sessions, each H40 balanced, plus distinct common probe and no overlap with formal C or U
+shared_probe_seed: 204218
+shared_probe_trials: 64
+local_lr: fixed cohort background lambda without background-center penalty
+ordinary_federated_auxiliary: {cohort: Stieger, rounds: 320, max_feature_norm: 1.0}
+inference:
+  confidence: 0.975
+  alpha: 0.05
+  ba_noninferiority: -0.03
+  brier_noninferiority: 0.005
+  mae_upper: 0.01
+  practical_brier_gain: 0.001
+  primary_holm: NK1 NK2 NK4 across the three utility cohorts
+  blocked_NK3: no valid p value, no numerical imputation
+  paired_aggregation: average days and seeds within person then original pairs, except NETBCI averages people for NK1 and NK4

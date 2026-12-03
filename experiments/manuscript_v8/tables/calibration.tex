@@ -1,0 +1,39 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Calibration substitution with fixed scoring trials.}}\label{tab:calibration}
+\begin{tabularx}{\linewidth}{@{}lrrYrr@{}}
+\toprule
+\textbf{Cohort} & \textbf{BA difference (pp)} & \textbf{Brier difference} & \textbf{C20 Brier UCB} & \textbf{Holm $P$} & \textbf{Accepted} \\
+\midrule
+OpenBMI & $0.60\;[-0.24,\,1.44]$ & $-0.00614\;[-0.00894,\,-0.00333]$ & 0.26643 & $9.88\times 10^{-8}$ & No \\
+Stieger & $1.19\;[-0.29,\,2.67]$ & $-0.00331\;[-0.00710,\,0.00048]$ & 0.23214 & $1.06\times 10^{-4}$ & Yes \\
+NETBCI & $-3.47\;[-8.33,\,1.39]$ & $0.01254\;[-0.00029,\,0.02537]$ & 0.23916 & $0.9222$ & No \\
+\bottomrule
+\end{tabularx}
+\tabnote{Cohort-specific settings from Table S9 apply to the rows in this table. Effects are H40 + C8 minus H0 + C20. Values in brackets are two-sided 97.5\% t intervals. UCB is the corresponding upper confidence bound of the C20 no-history Brier score. OpenBMI passed the paired margins and had a control Brier bound above 0.25. NETBCI passed the control-utility criterion. Stieger passed both sets of criteria and the adjusted test.}
+\medskip\small
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+Cohort & Trials & H0 BA (\%) & H0 Brier & H40 BA (\%) & H40 Brier \\
+\midrule
+OpenBMI & 12 & 66.85 & 0.23726 & 67.31 & 0.22939 \\
+OpenBMI & 16 & 66.81 & 0.23663 & 67.36 & 0.22863 \\
+Stieger & 12 & 64.43 & 0.21563 & 66.02 & 0.21214 \\
+Stieger & 16 & 64.66 & 0.21662 & 65.11 & 0.21308 \\
+NETBCI & 12 & 71.25 & 0.19985 & 71.25 & 0.19864 \\
+NETBCI & 16 & 72.78 & 0.19336 & 71.81 & 0.19239 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Intermediate calibration budgets report descriptive means on the fixed scoring records.}
+\medskip\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Cohort & H20 & H40 & H80 \\
+\midrule
+OpenBMI & 6.26 & 7.00 & \textemdash \\
+Stieger & 3.01 & 3.75 & 5.21 \\
+NETBCI & 1.08 & 1.48 & \textemdash \\
+\bottomrule
+\end{tabularx}
+\tabnote{Mean Brier gain (\(\times 10^{-3}\)) versus no history at C8 for each evaluated history dose.}
+\end{table}

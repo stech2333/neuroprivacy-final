@@ -1,6 +1,10 @@
 
 # NeuroPrivacy Final
 
+## V8 论文实验与复现
+
+[V8 实验索引](experiments/manuscript_v8/README.md)列出正文与补充材料的公开聚合结果、冻结配置和图表复现命令。[V8 分析模块](neuroprivacy/study_v8/)提供基于冻结特征的任务对照、校准、曲率草图、通信测量和背景优化。授权研究者可在本地加载原始研究输入，公开读者可直接用聚合结果重建图表。
+
 EEG 个人历史共享隔离研究。仓库归档早期正式协议的工程代码、Windows 进度监控、聚合结果与四张正式主图。正式验收于 2026 年 11 月 27 日完成，共 16 项。K1–K4 获支持，K5 通过联合非劣性与预测近似判定，K6 在受测的 OpenBMI、Stieger 离线路径通过。
 
 - [验收清单](manifests/acceptance_progress.md)

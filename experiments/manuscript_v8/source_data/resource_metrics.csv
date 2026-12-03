@@ -1,0 +1,51 @@
+cohort,seed,method,resource_scope,background_seconds,queries,communication_bytes,curvature_array_bytes,head_package_bytes,timing_metric,calls,mean_seconds
+OpenBMI,1,F1,serialized head package and local protocol,261.5577295999974,322,155276244,43336,49664,,,
+OpenBMI,2,F1,serialized head package and local protocol,246.68239489999542,322,155276244,43336,49664,,,
+OpenBMI,3,F1,serialized head package and local protocol,246.82441239999025,322,155276244,43336,49664,,,
+Stieger,1,F1,serialized head package and local protocol,264.3790100999904,322,228052500,128920,138016,,,
+NETBCI,1,F1,serialized head package and local protocol,75.04636979999486,322,30899554,1872,3760,,,
+OpenBMI,1,P1,mean per measured call,,,,,,local_fit_seconds,36,0.008976944443727715
+OpenBMI,1,P5,mean per measured call,,,,,,local_fit_seconds,36,0.00044050277857523825
+OpenBMI,1,F1,mean per measured call,,,,,,local_fit_seconds,36,0.00040983888821857463
+OpenBMI,2,P1,mean per measured call,,,,,,local_fit_seconds,36,0.00854356388703713
+OpenBMI,2,P5,mean per measured call,,,,,,local_fit_seconds,36,0.0004513499997200496
+OpenBMI,2,F1,mean per measured call,,,,,,local_fit_seconds,36,0.0003935055562275617
+OpenBMI,3,P1,mean per measured call,,,,,,local_fit_seconds,36,0.00901026944282219
+OpenBMI,3,P5,mean per measured call,,,,,,local_fit_seconds,36,0.00046542221995575045
+OpenBMI,3,F1,mean per measured call,,,,,,local_fit_seconds,36,0.0004143277777378292
+Stieger,1,P1,mean per measured call,,,,,,local_fit_seconds,44,0.01071815227326376
+Stieger,1,P5,mean per measured call,,,,,,local_fit_seconds,44,0.0006368863631161565
+Stieger,1,F1,mean per measured call,,,,,,local_fit_seconds,44,0.0005759318172005641
+NETBCI,1,P1,mean per measured call,,,,,,local_fit_seconds,12,0.0017513333332317416
+NETBCI,1,P5,mean per measured call,,,,,,local_fit_seconds,12,0.00031551666688756086
+NETBCI,1,F1,mean per measured call,,,,,,local_fit_seconds,12,0.0002680583359809437
+OpenBMI,1,P1,mean per measured call,,,,,,calibration_seconds,36,0.00044613888894673437
+OpenBMI,1,P1,mean per measured call,,,,,,inference_seconds,36,1.111388741669038e-05
+OpenBMI,1,P5,mean per measured call,,,,,,calibration_seconds,36,0.0004561194465269283
+OpenBMI,1,P5,mean per measured call,,,,,,inference_seconds,36,9.877779019815433e-06
+OpenBMI,1,F1,mean per measured call,,,,,,calibration_seconds,36,0.000479555553384772
+OpenBMI,1,F1,mean per measured call,,,,,,inference_seconds,36,8.24999814439151e-06
+OpenBMI,2,P1,mean per measured call,,,,,,calibration_seconds,36,0.0005065222212579101
+OpenBMI,2,P1,mean per measured call,,,,,,inference_seconds,36,1.0469444936865733e-05
+OpenBMI,2,P5,mean per measured call,,,,,,calibration_seconds,36,0.00045215555696308403
+OpenBMI,2,P5,mean per measured call,,,,,,inference_seconds,36,8.005554668165536e-06
+OpenBMI,2,F1,mean per measured call,,,,,,calibration_seconds,36,0.000433422222057642
+OpenBMI,2,F1,mean per measured call,,,,,,inference_seconds,36,8.133334227346091e-06
+OpenBMI,3,P1,mean per measured call,,,,,,calibration_seconds,36,0.00046024722380227305
+OpenBMI,3,P1,mean per measured call,,,,,,inference_seconds,36,1.098333288811975e-05
+OpenBMI,3,P5,mean per measured call,,,,,,calibration_seconds,36,0.00045695000153500587
+OpenBMI,3,P5,mean per measured call,,,,,,inference_seconds,36,8.786109699738316e-06
+OpenBMI,3,F1,mean per measured call,,,,,,calibration_seconds,36,0.0004613861120661669
+OpenBMI,3,F1,mean per measured call,,,,,,inference_seconds,36,8.063887233018047e-06
+Stieger,1,P1,mean per measured call,,,,,,calibration_seconds,44,0.0005800772728848228
+Stieger,1,P1,mean per measured call,,,,,,inference_seconds,44,2.1152272066418927e-05
+Stieger,1,P5,mean per measured call,,,,,,calibration_seconds,44,0.0004996227276437407
+Stieger,1,P5,mean per measured call,,,,,,inference_seconds,44,1.7672727567101404e-05
+Stieger,1,F1,mean per measured call,,,,,,calibration_seconds,44,0.000501854544960555
+Stieger,1,F1,mean per measured call,,,,,,inference_seconds,44,1.4679547100306742e-05
+NETBCI,1,P1,mean per measured call,,,,,,calibration_seconds,36,0.00079501388851592
+NETBCI,1,P1,mean per measured call,,,,,,inference_seconds,36,5.991667421767488e-06
+NETBCI,1,P5,mean per measured call,,,,,,calibration_seconds,36,0.0007766277780724017
+NETBCI,1,P5,mean per measured call,,,,,,inference_seconds,36,5.872223684693583e-06
+NETBCI,1,F1,mean per measured call,,,,,,calibration_seconds,36,0.0008358111121601218
+NETBCI,1,F1,mean per measured call,,,,,,inference_seconds,36,6.863890222222027e-06

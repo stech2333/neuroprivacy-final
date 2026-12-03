@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{\textbf{Head penalty on the development set.}}\label{tab:ridge}
+\begin{tabularx}{\linewidth}{@{}lYYYY@{}}
+\toprule
+\textbf{Value} & \textbf{OpenBMI CBraMod} & \textbf{OpenBMI EEGPT} & \textbf{Stieger TS} & \textbf{Stieger EEGPT} \\
+\midrule
+0.001 & 0.18274 & \textbf{0.16424} & \textbf{0.22067} & \textbf{0.22227} \\
+0.01 & \textbf{0.17251} & 0.20695 & 0.23875 & 0.22538 \\
+0.1 & 0.18249 & 0.22906 & 0.24913 & 0.23204 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Entries give development-set Brier score. Bold indicates the selected setting.}
+\end{table}

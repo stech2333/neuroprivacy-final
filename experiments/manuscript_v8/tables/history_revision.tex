@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{\textbf{Supplementary history controls at the independently selected configuration.}}\label{tab:history_revision}
+\begin{tabularx}{\linewidth}{@{}lYYYr@{}}
+\toprule
+\textbf{Pipeline} & \textbf{H20 vs H0} & \textbf{H40 vs H0} & \textbf{Gate vs full} & \textbf{Gate off (\%)} \\
+\midrule
+OpenBMI / EEGPT & $-4.743\;[-9.914,\,0.428]$ & $-5.571\;[-9.727,\,-1.416]$ & $0.682\;[-1.934,\,3.297]$ & 30.6 \\
+Stieger / TS & $-3.009\;[-7.159,\,1.141]$ & $-3.752\;[-6.977,\,-0.527]$ & $-0.047\;[-1.188,\,1.094]$ & 29.5 \\
+Stieger / EEGPT & $-1.398\;[-4.616,\,1.820]$ & $-4.313\;[-6.525,\,-2.101]$ & $0.531\;[-0.528,\,1.590]$ & 27.3 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Brier difference in thousandths. Negative values favor the first arm. The full update uses H40. Gate off is the fraction of calibration blocks where the gate selected a zero update. Aggregate source receipts give intermediate calibration budgets and the six candidate ranks.}
+\end{table}

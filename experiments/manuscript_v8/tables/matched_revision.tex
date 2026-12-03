@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Matched feature dimension and ridge in the Stieger record-role comparison.}}\label{tab:matched_revision}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+\textbf{Representation} & \textbf{Head dimension} & \textbf{Ridge} & \textbf{Task BA (\%)} & \textbf{H--W (pp)} \\
+\midrule
+TS & 947 & 0.001 & 65.44 & 41.67 \\
+TS & 947 & 0.01 & 64.50 & 33.33 \\
+TS & 947 & 0.1 & 63.93 & 33.33 \\
+TS & 129 & 0.001 & 62.30 & 29.76 \\
+TS & 129 & 0.01 & 63.25 & 26.19 \\
+TS & 129 & 0.1 & 62.34 & 22.62 \\
+EEGPT & 2049 & 0.001 & 64.94 & 34.52 \\
+EEGPT & 2049 & 0.01 & 65.99 & 25.00 \\
+EEGPT & 2049 & 0.1 & 65.54 & 20.24 \\
+EEGPT & 129 & 0.001 & 64.19 & 27.38 \\
+EEGPT & 129 & 0.01 & 64.70 & 15.48 \\
+EEGPT & 129 & 0.1 & 65.44 & 11.90 \\
+\bottomrule
+\end{tabularx}
+\tabnote{Means over the same 21 pairs. PCA used 128 components fitted only on development history, plus the intercept.}
+\end{table}
